@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Student Registration System">
+    <title>Student Registration System</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>Student Registration System</h1>
+            <p>Manage student records efficiently with Add, Edit and Delete functionality.</p>
+        </header>
+
+        <section class="form-section">
+
+            <h2>Register Student</h2>
+
+            <form id="studentForm">
+
+                <div class="input-group">
+                    <label>Student Name</label>
+                    <input type="text" id="studentName" placeholder="Enter student name">
+                </div>
+
+                <div class="input-group">
+                    <label>Student ID</label>
+                    <input type="text" id="studentId" placeholder="Enter student ID">
+                </div>
+
+                <div class="input-group">
+                    <label>Email ID</label>
+                    <input type="email" id="email" placeholder="Enter email address">
+                </div>
+
+                <div class="input-group">
+                    <label>Contact Number</label>
+                    <input type="text" id="contact" placeholder="Enter contact number">
+                </div>
+
+                <button type="submit" id="submitBtn">
+                    Add Student
+                </button>
+
+            </form>
+
+            <div id="message"></div>
+
+        </section>
+
+        <section class="records-section">
+
+            <div class="record-header">
+                <h2>Registered Students</h2>
+                <p>Total Students:
+                    <span id="studentCount">0</span>
+                </p>
+            </div>
+
+            <div class="table-container">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>Name</th>
+                            <th>Student ID</th>
+                            <th>Email</th>
+                            <th>Contact</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="studentTableBody">
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
